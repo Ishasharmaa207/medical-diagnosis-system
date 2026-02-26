@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intelligent Medical Screening System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Medical Screening System</h1>
+
+    <label>Temperature (°F)</label>
+    <input type="number" id="temp">
+
+    <label>Blood Pressure (Systolic mmHg)</label>
+    <input type="number" id="bp">
+
+    <label>Blood Sugar (mg/dL)</label>
+    <input type="number" id="sugar">
+
+    <h3>Select Symptoms</h3>
+
+    <div class="symptoms">
+        <label><input type="checkbox" id="cough"> Cough</label>
+        <label><input type="checkbox" id="cold"> Cold</label>
+        <label><input type="checkbox" id="bodyPain"> Body Pain</label>
+        <label><input type="checkbox" id="fatigue"> Fatigue</label>
+        <label><input type="checkbox" id="yellowEyes"> Yellow Eyes</label>
+        <label><input type="checkbox" id="headache"> Headache</label>
+        <label><input type="checkbox" id="vomiting"> Vomiting</label>
+        <label><input type="checkbox" id="lossAppetite"> Loss of Appetite</label>
+    </div>
+
+    <button onclick="analyzeHealth()">Analyze</button>
+
+    <div class="result-box">
+        <h2>Result</h2>
+        <p id="result"></p>
+        <p id="severity"></p>
+    </div>
+
+    <div class="disclaimer">
+        <strong>Disclaimer:</strong> This system provides preliminary screening only.
+        In serious or emergency conditions, visit a qualified doctor as soon as possible.
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

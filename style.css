@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef');
+    background-size: cover;
+    color: white;
+}
+
+.container {
+    width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(0,0,0,0.75);
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e7e34;
+}
+
+.result-box {
+    margin-top: 20px;
+}
+
+.disclaimer {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #ffc107;
+}
